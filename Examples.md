@@ -113,7 +113,7 @@ As a result, output files will be created in your folder:
 
 ## ...with data
 
-For sending data will be charged a fee equal to the data field lehgth. For example, if data="qwerty", then fee=6.
+For sending data will be charged a fee equal to the data field length. For example, if data="qwerty", then fee=6.
 
 ```shell
 > python crypt_example_bin.py create-tx --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --nonce=3 --pubkey=mh_public.pub --privkey=mh_private.pem
