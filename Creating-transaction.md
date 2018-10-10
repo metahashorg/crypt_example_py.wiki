@@ -30,7 +30,7 @@ Signed text (to (without 0x), value, fee, nonce, data counter, data) looks as fo
 00310693853b38a469b3b72121fac3a84fff6ece83680beaf601000100
 ```
 
-After that this string is converted in binary format, and then binary data is signed with a private key.
+After that this string is converted in binary format, and then binary data is signed with a private key. Learn more about data signing clicking the following [link](https://developers.metahash.org/hc/en-us/articles/360002712193-Getting-started-with-Metahash-network#h_896165069481524484540449).
 
 As a result, we get transaction:
 
