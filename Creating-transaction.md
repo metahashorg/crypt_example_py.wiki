@@ -1,6 +1,6 @@
 # Input
 
-For create transaction you need:
+For creating transaction you need:
 
 - private key,
 - public key,
@@ -28,7 +28,7 @@ target Metahash address is
 
 ## Without data
 
-We want send **value=1** to target Metahash address. This is the first transaction (**nonce=1**). We don't send data (**data** is empty) and no fee for this transaction (**fee=0**).
+We want to send **value=1** to target Metahash address. This is the first transaction (**nonce=1**). We don't send data (**data** is empty) as well as fee for this transaction (**fee=0**).
 
 Signed text (to (without 0x), value, fee, nonce, data counter, data) looks as follows:
 
@@ -36,9 +36,9 @@ Signed text (to (without 0x), value, fee, nonce, data counter, data) looks as fo
 00310693853b38a469b3b72121fac3a84fff6ece83680beaf601000100
 ```
 
-After that this string is converted in binary format, and then binary data is signed with a private key. [More information](https://developers.metahash.org/hc/en-us/articles/360002712193-Getting-started-with-Metahash-network#h_896165069481524484540449) about signing data.
+After that this string is converted to binary format, and then binary data is signed with a private key. [More information](https://developers.metahash.org/hc/en-us/articles/360002712193-Getting-started-with-Metahash-network#h_896165069481524484540449) about signing data.
 
-As a result, we get transaction:
+As a result the following transaction will be created:
 
 ```shell
 {
