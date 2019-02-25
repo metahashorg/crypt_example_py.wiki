@@ -18,9 +18,9 @@ Your Metahash address is 0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b
 
 As a result, output files will be created in your folder:
 
-- mh_private.pem - private key file
-- mh_public.pub - public key file
-- mh_address.txt - metahash address file
+- 0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b_private.pem - private key file
+- 0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b_public.pub - public key file
+- 0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b.txt - metahash address file
 
 # Fetch balance of Metahash wallet by address
 
@@ -95,7 +95,7 @@ As a result, output files will be created in your folder:
 ## ...without data
 
 ```shell
-> python crypt_example_bin.py create-tx --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --nonce=3 --pubkey=mh_public.pub --privkey=mh_private.pem
+> python crypt_example_bin.py create-tx --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --nonce=3 --privkey=mh_private.pem
 {
     "jsonrpc": "2.0",
     "method": "mhc_send",
@@ -116,7 +116,7 @@ As a result, output files will be created in your folder:
 For sending data will be charged a fee equal to the data field length. For example, if data="qwerty", then fee=6.
 
 ```shell
-> python crypt_example_bin.py create-tx --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --nonce=3 --pubkey=mh_public.pub --privkey=mh_private.pem
+> python crypt_example_bin.py create-tx --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --nonce=3 --privkey=mh_private.pem
 {
     "jsonrpc": "2.0",
     "method": "mhc_send",
@@ -140,7 +140,7 @@ As a result, we get a transaction hash in "params".
 
 ```shell
 # example for dev-net
-> python crypt_example_bin.py send-tx --net=dev --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --pubkey=mh_public.pub --privkey=mh_private.pem
+> python crypt_example_bin.py send-tx --net=dev --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --privkey=mh_private.pem
 {
     "result": "ok",
     "params": "863b08cce1f6936645065cc0da050ed0028291af70516bccdb5eec6ad0cef0d5"
@@ -149,11 +149,9 @@ As a result, we get a transaction hash in "params".
 
 ## ...with data
 
-Now you can send transaction with data only "test" network.
-
 ```shell
 # example for test-net
-> python crypt_example_bin.py send-tx --net=test --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --pubkey=mh_public.pub --privkey=mh_private.pem
+> python crypt_example_bin.py send-tx --net=dev --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --privkey=mh_private.pem
 {
     "result": "ok",
     "params": "e5147c8c42c94344a067fe2ded493f15cc8e4299b3333f6651ecd3e6381bfefa"
