@@ -139,7 +139,6 @@ As a result, we get a transaction hash in "params".
 ## ...without data
 
 ```shell
-# example for dev-net
 > python crypt_example_bin.py send-tx --net=dev --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --privkey=mh_private.pem
 {
     "result": "ok",
@@ -150,7 +149,6 @@ As a result, we get a transaction hash in "params".
 ## ...with data
 
 ```shell
-# example for test-net
 > python crypt_example_bin.py send-tx --net=dev --data="qwerty" --to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d --value=1000 --privkey=mh_private.pem
 {
     "result": "ok",
